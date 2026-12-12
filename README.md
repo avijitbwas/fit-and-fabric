@@ -149,7 +149,7 @@ npm run preview
 
 # 👤 Author
 
-# Avjit Biswas
+# Avijit Biswas
 
 ## :mailbox: Reach me out
 
