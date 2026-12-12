@@ -1,33 +1,33 @@
-# 🛍️ Fit and Fabric – Shopping Web App
+# Fit and Fabric | Shopping Web App
 
-**Fit and Fabric** is a responsive single-page shopping web application built with **React**, **Tailwind CSS**, and **Vite**.  
+**Fit and Fabric** is a responsive single page shopping web application built with **React**, **Tailwind CSS**, and **Vite**.  
 It allows users to browse and buy products like **T-Shirts** and **Pants**, manage their cart, and complete checkout with discounts and price details.
 
-## [🚀 Live Demo:](https://fit-and-fabric.vercel.app)
+## [Live Demo:](https://fit-and-fabric.vercel.app)
 
 ---
 
-## 📌 Features
+## Features
 
-- 🛒 **Product Listing** – Browse items like T-Shirts & Pants  
-- 🛒 **Product Sorting** – Sort Based on most popular,newest, price high to low, low to high
-- 🔍 **Search Bar** – Find products easily by title  
-- ➕ **Add to Cart** – Add selected items to the cart  
-- 🛍️ **Cart Management** – View and update product quantities  
-- 💰 **Price Calculation** – Displays:
+- **Product Listing** Browse items like T-Shirts & Pants  
+- **Product Sorting** Sort Based on most popular,newest, price high to low, low to high
+- **Search Bar** Find products easily by title  
+- **Add to Cart** Add selected items to the cart  
+- **Cart Management** View and update product quantities  
+- **Price Calculation** Displays:
   - Original Price  
   - 20% Discounted Price (auto-applied for all users)  
   - Total Price (including delivery charge)  
-- 📊 **Order Summary** – Right-side cart with detailed pricing  
-- ✅ **Checkout Flow** – Click checkout button to confirm order  
-- 📦 **Order Confirmation Modal** – Pops up after checkout  
-- 📱 **Responsive Design** – Works seamlessly across all devices  
+- **Order Summary** Right side cart with detailed pricing  
+- **Checkout Flow** Click checkout button to confirm order  
+- **Order Confirmation Modal** Pops up after checkout  
+- **Responsive Design** Works seamlessly across all devices  
 
 ---
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **React**
 - **Tailwind CSS**
@@ -36,7 +36,7 @@ It allows users to browse and buy products like **T-Shirts** and **Pants**, mana
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 fit-and-fabric
@@ -98,28 +98,28 @@ fit-and-fabric
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🖼️ Package
+### Package
 
 ![Products](./src/assets/preview/products.png)
 
-### 🖼️ Full Preview
+### Full Preview
 
 ![Cart](./src/assets/preview/cart.png)
 
-### 🖼️ Full page
+### Full page
 
 ![Full Page](./src/assets/preview/full-preview.png)
 
 ---
 
-## 👥 How to Clone, Setup & Run
+## How to Clone, Setup & Run
 
-### 📥 Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/devo-ab/fit-and-fabric.git
+git clone https://github.com/avijitbwas/fit-and-fabric.git
 cd fit-and-fabric
 ```
 
@@ -154,8 +154,22 @@ npm run preview
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="https://linkedin.com/in/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://twitter.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://facebook.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://instagram.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itsavijitb" height="30" width="40" /></a>
+<a href="avijit0ae@gmail.com" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
+</a>
+<a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/linkedin.png" alt="LinkedIn" height="35" width="35" />
+</a>
+<a href="https://discord.com/users/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/discord.png" alt="Discord" height="35" width="35" />
+</a>
+<a href="https://x.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/x.png" alt="X" height="35" width="35" />
+</a>
+<a href="https://www.instagram.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/instagram.png" alt="Instagram" height="35" width="35" />
+</a>
+<a href="https://www.facebook.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/facebook.png" alt="Facebook" height="35" width="35" />
+</a>
 </p>
