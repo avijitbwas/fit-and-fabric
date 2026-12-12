@@ -147,7 +147,7 @@ npm run build
 npm run preview
 ```
 
-# 👤 Author
+# Author
 
 # Avijit Biswas
 
